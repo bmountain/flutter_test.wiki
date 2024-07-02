@@ -4,7 +4,11 @@ iOS App Development provisioning profileがない． Xcodeから一度ビルド�
 
 - Target of URI doesn't exist 'package:flutter/material.dart'
 
-追加パッケージがインストールされていない．[インストール](https://stackoverflow.com/questions/44909653/visual-studio-code-target-of-uri-doesnt-exist-packageflutter-material-dart)する．
+追加パッケージがインストールされていない．インストールする：
+```
+flutter packages get
+flutter packages upgrade
+```
 
 - `require': cannot load such file
 ffiがインストールされていない可能性あり
